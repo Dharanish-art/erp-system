@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Vendors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ERP SYSTEM</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+
+    <a href="employees.html">Employees</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="vendors.html">Vendors</a>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+        <h2>Vendor Management</h2>
+
+    </div>
+
+    <div class="form-container">
+
+        <input
+            type="hidden"
+            id="vendor_id"
+        >
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Vendor"
+            onkeyup="searchVendors()"
+        >
+
+        <input
+            type="text"
+            id="vendor_name"
+            placeholder="Vendor Name"
+        >
+
+        <input
+            type="text"
+            id="phone"
+            placeholder="Phone"
+        >
+
+        <input
+            type="text"
+            id="address"
+            placeholder="Address"
+        >
+
+        <button onclick="saveVendor()">
+
+            Save Vendor
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Vendor Name</th>
+
+                <th>Phone</th>
+
+                <th>Address</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="vendorTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/vendors.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ERP SYSTEM</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+
+    <a href="employees.html">Employees</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="vendors.html">Vendors</a>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+        <h2>Products Management</h2>
+
+    </div>
+
+    <div class="form-container">
+
+        <input
+            type="hidden"
+            id="product_id"
+        >
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Product"
+            onkeyup="searchProducts()"
+        >
+
+        <input
+            type="text"
+            id="product_name"
+            placeholder="Product Name"
+        >
+
+        <input
+            type="number"
+            id="stock"
+            placeholder="Stock"
+        >
+
+        <input
+            type="number"
+            id="price"
+            placeholder="Price"
+        >
+
+        <input
+            type="text"
+            id="category"
+            placeholder="Category"
+        >
+
+        <button onclick="saveProduct()">
+
+            Save Product
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Product</th>
+
+                <th>Stock</th>
+
+                <th>Price</th>
+
+                <th>Category</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="productTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/products.js"></script>
+
+</body>
+</html>

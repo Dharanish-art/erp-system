@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Employees</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ERP SYSTEM</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+
+    <a href="employees.html">Employees</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="vendors.html">Vendors</a>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+        <h2>Employee Management</h2>
+
+    </div>
+
+    <div class="form-container">
+
+        <input
+            type="hidden"
+            id="employee_id"
+        >
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Employee"
+            onkeyup="searchEmployees()"
+        >
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Employee Name"
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Employee Email"
+        >
+
+        <input
+            type="text"
+            id="department"
+            placeholder="Department"
+        >
+
+        <input
+            type="number"
+            id="salary"
+            placeholder="Salary"
+        >
+
+        <button onclick="saveEmployee()">
+
+            Save Employee
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Name</th>
+
+                <th>Email</th>
+
+                <th>Department</th>
+
+                <th>Salary</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="employeeTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/employees.js"></script>
+
+</body>
+</html>
